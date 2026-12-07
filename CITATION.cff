@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you refer to this repository, please cite it as a research project in development, not as a peer-reviewed manuscript."
+title: "Principle of Fluidity | Princípio da Fluidez"
+authors:
+  - family-names: "Saad"
+    given-names: "Ricardo Nunes"
+repository-code: "https://github.com/riconunessaad/principle-of-fluidity"
