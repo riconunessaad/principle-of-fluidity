@@ -14,6 +14,19 @@ Projeto de pesquisa independente sobre fluxos, acumulação, gargalos, adaptaç�
 
 Busca-se desenvolver simulações reproduzíveis, comparações críticas com a literatura de filas, redes e sistemas complexos, e validação empírica independente. Discussões críticas são bem-vindas em [Issues](https://github.com/riconunessaad/principle-of-fluidity/issues).
 
+## Research structure / Estrutura da pesquisa
+
+- [Manuscripts / Manuscritos](manuscripts/)
+- [Mathematical models / Modelos matemáticos](mathematical-models/)
+- [Simulations / Simulações](simulations/)
+- [Datasets / Dados](datasets/)
+- [Case studies / Estudos de caso](case-studies/)
+- [References / Referências](references/)
+- [Contribution guidelines / Contribuições](CONTRIBUTING.md)
+- [Citation metadata / Citação](CITATION.cff)
+- [Version history / Histórico](CHANGELOG.md)
+- [Licensing status / Licenciamento](LICENSING.md)
+
 ## Status / Situação
 
 Repository initialized on 2026-12-07. Manuscripts, research code and data await review and explicit licensing before public release. No DOI or peer-reviewed publication is claimed. AI assistance was used in research development and drafting; detailed disclosures will accompany released material.
