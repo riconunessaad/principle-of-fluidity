@@ -27,10 +27,22 @@ Busca-se desenvolver simulações reproduzíveis, comparações críticas com a 
 - [Version history / Histórico](CHANGELOG.md)
 - [Licensing status / Licenciamento](LICENSING.md)
 
+## Publication / Publicação
+
+The first Portuguese-language manuscript was published as a Zenodo preprint on 2026-12-15, editorial version 1.0.
+
+**Princípio da Fluidez: Fundamentos, Modelagem e Verificação Inicial** — Ricardo Nunes Saad.
+
+- DOI: https://doi.org/10.5281/zenodo.25232960
+- ORCID: https://orcid.org/0009-0002-8002-4856
+- Manuscript license: CC BY-NC 4.0.
+
+O primeiro manuscrito em português foi publicado como preprint no Zenodo em 15/12/2026, versão editorial 1.0. O trabalho está vinculado ao ORCID do autor. A publicação não equivale à revisão por pares, nem estabelece originalidade científica, causalidade ou validade universal.
+
 ## Status / Situação
 
-Repository initialized on 2026-12-07. Manuscripts, research code and data await review and explicit licensing before public release. No DOI or peer-reviewed publication is claimed. AI assistance was used in research development and drafting; detailed disclosures will accompany released material.
+Repository initialized on 2026-12-07. The manuscript is available through Zenodo; research code and data remain private pending separate licensing. AI assistance in drafting, programming and computational checks is disclosed in the manuscript. Independent empirical validation and assessment of novelty remain pending.
 
-Repositório iniciado em 07/12/2026. Manuscritos, códigos e dados aguardam revisão e definição explícita de licenças antes da publicação. Não se reivindica DOI nem revisão por pares. Houve assistência de IA no desenvolvimento e redação; declarações detalhadas acompanharão os materiais publicados.
+Repositório iniciado em 07/12/2026. O manuscrito está disponível no Zenodo; código e dados permanecem privados, sujeitos a licenciamento separado. A assistência de IA na redação, programação e conferência computacional está declarada. Validação empírica independente e avaliação de originalidade permanecem pendentes.
 
-Public visibility does not constitute an open reuse license. / A visibilidade pública não constitui licença aberta de reutilização.
+The manuscript license does not extend to this repository, code or data. / A licença do manuscrito não se estende a este repositório, código ou dados.
