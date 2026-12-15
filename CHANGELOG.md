@@ -1,5 +1,11 @@
 # Version history | Histórico
 
+## 2026-12-15
+- Published Portuguese manuscript editorial version 1.0 as a Zenodo preprint: https://doi.org/10.5281/zenodo.25232960.
+- Manuscript licensed CC BY-NC 4.0; code and data licensing remains separate.
+- Work linked to the author's ORCID: https://orcid.org/0009-0002-8002-4856.
+- Publicação do manuscrito em português, versão editorial 1.0; resultados e limites metodológicos preservados. Não houve revisão por pares.
+
 ## 2026-12-07
 - Initialized public repository and bilingual project presentation.
 - Established research directories, citation metadata and contribution guidelines.
