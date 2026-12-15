@@ -1,7 +1,20 @@
 cff-version: 1.2.0
-message: "If you refer to this repository, please cite it as a research project in development, not as a peer-reviewed manuscript."
+message: "Please cite the published preprint when referring to the scientific manuscript. The work has not been peer reviewed."
 title: "Principle of Fluidity | Princípio da Fluidez"
 authors:
   - family-names: "Saad"
     given-names: "Ricardo Nunes"
+    orcid: "https://orcid.org/0009-0002-8002-4856"
 repository-code: "https://github.com/riconunessaad/principle-of-fluidity"
+preferred-citation:
+  type: unpublished
+  title: "Princípio da Fluidez: Fundamentos, Modelagem e Verificação Inicial"
+  authors:
+    - family-names: "Saad"
+      given-names: "Ricardo Nunes"
+      orcid: "https://orcid.org/0009-0002-8002-4856"
+  year: 2026
+  month: 12
+  version: "1.0"
+  doi: "10.5281/zenodo.25232960"
+  url: "https://doi.org/10.5281/zenodo.25232960"
