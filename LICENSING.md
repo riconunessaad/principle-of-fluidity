@@ -1,9 +1,13 @@
 # Licensing status | Situação das licenças
 
-Public access is not a general permission to reuse or redistribute research materials. Applicable law and GitHub terms still apply. No open license has been adopted yet.
+## Published manuscript / Manuscrito publicado
 
-O acesso público não equivale à autorização geral de reutilização ou redistribuição de materiais de pesquisa. A legislação aplicável e os termos do GitHub continuam válidos. Nenhuma licença aberta foi adotada até o momento.
+The Zenodo preprint version 1.0 (15 December 2026), DOI https://doi.org/10.5281/zenodo.25232960, is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Copyright © 2026 Ricardo Nunes Saad.
 
-Proposed options for the author to review: CC BY 4.0 for manuscripts and MIT for original software. These are options only and do not grant permissions.
+O preprint publicado no Zenodo, versão 1.0, está sob CC BY-NC 4.0. A licença permite os usos não comerciais autorizados em seus termos, com atribuição. Usos comerciais do material protegido exigem autorização quando não abrangidos por exceções legais.
 
-Opções propostas para análise do autor: CC BY 4.0 para manuscritos e MIT para software original. São apenas opções e não concedem permissões.
+## Repository, code and data / Repositório, código e dados
+
+No general reuse license has been adopted for the repository or private research code and data. The manuscript license does not extend to these materials. Applicable law and GitHub terms still apply.
+
+Nenhuma licença geral de reutilização foi adotada para o repositório, código privado ou dados. A licença do manuscrito não se estende a esses materiais. A legislação aplicável e os termos do GitHub continuam válidos.
