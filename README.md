@@ -39,6 +39,12 @@ The first Portuguese-language manuscript was published as a Zenodo preprint on 2
 
 O primeiro manuscrito em português foi publicado como preprint no Zenodo em 15/12/2026, versão editorial 1.0. O trabalho está vinculado ao ORCID do autor. A publicação não equivale à revisão por pares, nem estabelece originalidade científica, causalidade ou validade universal.
 
+## Editorial progress / Evolução editorial
+
+On 2026-12-16, a separate English-language article (v1.4) was submitted to a scientific journal. Receipt is confirmed; editorial screening and any peer review remain pending. The submitted article and private research materials are not released here.
+
+Em 16/12/2026, um artigo separado em inglês (v1.4) foi submetido a um periódico científico. O recebimento foi confirmado; a avaliação editorial e eventual revisão por pares continuam pendentes. O artigo submetido e os materiais privados não são divulgados neste repositório.
+
 ## Status / Situação
 
 Repository initialized on 2026-12-07. The manuscript is available through Zenodo; research code and data remain private pending separate licensing. AI assistance in drafting, programming and computational checks is disclosed in the manuscript. Independent empirical validation and assessment of novelty remain pending.
